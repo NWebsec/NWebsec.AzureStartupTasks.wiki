@@ -1,4 +1,4 @@
-In its first version, NWebsec.AzureStartupTasks provides an Azure startup task to harden the TLS configuration of Azure instances. Note that the startup tasks are built for [Azure cloud services](http://www.windowsazure.com/en-us/services/cloud-services/), they are not suitable for [Azure websites](http://www.windowsazure.com/en-us/services/web-sites/).
+NWebsec.AzureStartupTasks provides an Azure startup task to harden the TLS configuration of Azure instances. Note that the startup tasks are built for [Azure cloud services](http://www.windowsazure.com/en-us/services/cloud-services/), they are not suitable for [Azure websites](http://www.windowsazure.com/en-us/services/web-sites/).
 
 You'll find the library on NuGet: [NWebsec.AzureStartupTasks](http://nuget.org/packages/NWebsec.AzureStartupTasks/). You can also get it under "Releases".
 
