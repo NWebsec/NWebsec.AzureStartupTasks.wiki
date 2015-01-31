@@ -3,7 +3,7 @@ The TLS hardening startup task will configure Azure instances according to the l
 You can use the startup task for Azure instances running Guest OS version 2 or newer.
 
 ## TLS configuration
-The recommended TLS configuration is likely to change over time, configuration for each version of [[NWebsec.AzureStartupTasks]] is accounted for here.
+The recommended TLS configuration is likely to change over time, configuration for each version of [NWebsec.AzureStartupTasks](Home) is accounted for here.
 
 ### NWebsec.AzureStartupTasks 1.1.0
 TLS configuration in accordance with the SSL Labs TLS configuration guidance v. 1.3.
