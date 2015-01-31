@@ -1,0 +1,1 @@
+The NWebsec ASP.NET security libraries live in [another repository](https://github.com/NWebsec/NWebsec/wiki).
